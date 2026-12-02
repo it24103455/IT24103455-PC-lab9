@@ -1,5 +1,5 @@
 SE3082 Lab 9 - Exercise 3: Vector addition with 512 blocks and one thread each
-Student: IT24103454   |   Runtime: Google Colab, Tesla T4 GPU
+Student: IT24103455   |   Runtime: Google Colab, Tesla T4 GPU
 
 ==================================================================
 $ nvcc -arch=sm_75 ex3_blocks.cu -o ex3_blocks && ./ex3_blocks
