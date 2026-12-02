@@ -1,5 +1,5 @@
 SE3082 Lab 9 - Exercise 1: Set up the CUDA environment in Google Colab
-Student: IT24103454   |   Runtime: Google Colab, Tesla T4 GPU
+Student: IT24103455   |   Runtime: Google Colab, Tesla T4 GPU
 
 ==================================================================
 $ nvidia-smi
