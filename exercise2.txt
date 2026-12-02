@@ -1,5 +1,5 @@
 SE3082 Lab 9 - Exercise 2: Simple calculation program (adding two numbers)
-Student: IT24103499   |   Runtime: Google Colab, Tesla T4 GPU
+Student: IT24103454   |   Runtime: Google Colab, Tesla T4 GPU
 
 ==================================================================
 $ nvcc -arch=sm_75 ex2_add.cu -o ex2_add && ./ex2_add
