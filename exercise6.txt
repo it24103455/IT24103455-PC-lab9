@@ -1,5 +1,5 @@
 SE3082 Lab 9 - Exercise 6: Multiply two 10,000 x 10,000 matrices element by element (2D grid)
-Student: IT24103454   |   Runtime: Google Colab, Tesla T4 GPU
+Student: IT24103455   |   Runtime: Google Colab, Tesla T4 GPU
 
 ==================================================================
 $ nvcc -arch=sm_75 ex6_matrix.cu -o ex6_matrix && ./ex6_matrix
